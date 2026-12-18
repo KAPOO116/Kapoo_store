@@ -1,0 +1,230 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #09090d;
+  color: white;
+  font-family: 'Cairo', sans-serif;
+}
+
+.topbar {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #29202a;
+}
+
+.brand {
+  color: white;
+  text-decoration: none;
+  font-weight: 900;
+}
+
+.brand b {
+  color: #ff263d;
+}
+
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  background: #ff263d;
+  padding: 5px 12px;
+  border-radius: 8px;
+  margin-left: 7px;
+  box-shadow: 0 0 15px #ff263d;
+}
+
+.live-label {
+  color: #38df85;
+  font-size: 12px;
+}
+
+.container {
+  width: min(92%, 700px);
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 45px 0;
+}
+
+.eyebrow {
+  color: #ff263d;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+.hero h1 {
+  font-size: 38px;
+}
+
+.hero h1 span {
+  color: #ff263d;
+  text-shadow: 0 0 20px #ff263d;
+}
+
+.hero p {
+  color: #999;
+}
+
+.games-section,
+.form-section {
+  background: #15151d;
+  border: 1px solid #30202a;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 30px #0005;
+}
+
+.games-section h2,
+.form-section h2 {
+  font-size: 20px;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.game-card {
+  background: #20202a;
+  color: white;
+  border: 1px solid #39303a;
+  border-radius: 12px;
+  padding: 15px 5px;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 800;
+  transition: .2s;
+}
+
+.game-card:hover {
+  transform: translateY(-3px);
+}
+
+.game-card.selected {
+  border-color: #ff263d;
+  background: #35131d;
+  box-shadow: 0 0 15px #ff263d40;
+}
+
+.game-icon {
+  display: grid;
+  place-items: center;
+  width: 45px;
+  height: 45px;
+  margin: 0 auto 10px;
+  border-radius: 12px;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.pubg {
+  background: #d4a43b;
+  color: black;
+}
+
+.fire {
+  background: #e94b18;
+}
+
+.football {
+  background: #168c66;
+}
+
+.game-card span:not(.game-icon) {
+  display: block;
+  font-size: 11px;
+  direction: ltr;
+}
+
+.game-card small {
+  color: #aaa;
+  font-size: 10px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 7px;
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #39303a;
+  background: #0d0d13;
+  color: white;
+  border-radius: 10px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #ff263d;
+  box-shadow: 0 0 10px #ff263d30;
+}
+
+input::placeholder {
+  color: #777;
+}
+
+#submitBtn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  background: linear-gradient(90deg, #ff263d, #b60024);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 0 20px #ff263d40;
+}
+
+#submitBtn:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+#statusMessage {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #888;
+}
+
+footer span {
+  color: #ff263d;
+}
+
+@media(max-width: 400px) {
+  .games-grid {
+    gap: 5px;
+  }
+
+  .game-card {
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
